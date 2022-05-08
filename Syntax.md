@@ -27,3 +27,4 @@ There are such commands, which can be used from command line:
 * **start _*project_name*_**: starts tracking in a chosen **mode**;
 * **describe _*project_name*_ _*request_name(optional)*_**: describes settings from configurational file attached to certain project and request;
 * **stop _*project_name*_**: stops tracking for a certain project if such one is run;
+* **status _*project_name*_**: shows status of a certain project
