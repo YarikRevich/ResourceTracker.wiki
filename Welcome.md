@@ -4,8 +4,8 @@ The project is fully open-source.
 
 ## Overview 
 
-* [Available providers](Features#available-providers)
-
-Can work as a one request-response cli application or a demon
+* [Features](Features)
+    * [Available providers](Features#available-providers)
+    * [Modes](Features#modes)
 
 Can send alarm notifications if something goes wrong
