@@ -25,7 +25,10 @@ Here is a table with all statements.
 There are such commands, which can be used from command line:
 
 * **help**: shows all available commands;
-* **start _*project_name*_**: starts tracking in a chosen **mode**;
-* **describe _*project_name*_ _*request_name(optional)*_**: describes settings from configurational file attached to certain project and request;
-* **stop _*project_name*_**: stops tracking for a certain project if such one is run;
-* **status _*project_name*_**: shows status of a certain project
+* **start** _*project_name*_: starts tracking in a chosen **mode**;
+* **stop** _*project_name*_: stops tracking for a certain project if such one is run;
+* **status** _*project_name*_: shows status of a certain project;
+* **describe** _*project_name*_ _*request_name(optional)*_: describes settings from configurational file attached to certain project and request;
+* **logs** _*limit(optional;default:5)*_: shows the last logs no longer than stated length
+* **validate**: validates configurational file
+
