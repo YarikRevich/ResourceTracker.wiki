@@ -2,11 +2,9 @@
 
 The project is fully open-source. 
 
-## Available providers
+## Overview 
 
-* Google Cloud Platform(GCP)
-* Amazon Web Services(AWS)
-* Azure(AZ)
+* [Available providers](wiki/Features#available-providers)
 
 Can work as a one request-response cli application or a demon
 
