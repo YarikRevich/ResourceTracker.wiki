@@ -1,3 +1,12 @@
+_*ResourceTracker*_ uses YAML configurational language to set a configuration
+
+These are examples of configurational files for all available cloud providers:
+
+* [Google Cloud Platform(GCP)](docs/images/gcp.img)
+* [Amazon Web Services(AWS)](docs/images/aws.img)
+* [Azure(AZ)](docs/images/az.img)
+
+
 "local" is a declaration, which contains statements, which will be related only for a local machine.
 
 "cloud" is a declaration, which contains statements, which will be related only for a cloud provider resources.
