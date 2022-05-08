@@ -13,3 +13,9 @@ If you select **daemon** mode, the application will send requests using schedule
 If you select **direct** mode, the application will use requests set in configuration file, and send them only once, and return response to **stdout**.
 
 In order to understand how to use of these modes go to [syntax](Syntax#modes)
+
+## Report 
+
+_*ResourceTracker*_ records all resonses and then can generate reports. 
+
+Those reports can be sent to a certain email set in configurational file.
