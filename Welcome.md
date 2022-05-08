@@ -4,7 +4,7 @@ The project is fully open-source.
 
 ## Overview 
 
-* [Available providers](wiki/Features#available-providers)
+* [Available providers](Features#available-providers)
 
 Can work as a one request-response cli application or a demon
 
