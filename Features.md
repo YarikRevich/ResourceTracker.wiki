@@ -6,7 +6,7 @@
 
 ## Modes
 
-"ResourceTracker" can work both like **daemon** and **direct** application
+_*ResourceTracker*_ can work both like **daemon** and **direct** application
 
 If you select **daemon** mode, the application will send requests using scheduler set by configuration file.
 
