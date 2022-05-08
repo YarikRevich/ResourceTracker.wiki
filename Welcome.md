@@ -1,6 +1,4 @@
-"ResourceTracker" is a tool used for cloud-based scheduled fulfil of tasks.
-
-The project is fully open-source. 
+_*ResourceTracker*_ is a tool used for cloud-based scheduled fulfil of tasks. 
 
 ## Overview 
 
