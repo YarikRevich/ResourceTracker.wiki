@@ -1,5 +1,3 @@
-_*ResourceTracker*_ is a tool used for cloud-based scheduled fulfil of tasks. 
-
 ## Overview 
 
 * [Features](Features)
@@ -9,3 +7,7 @@ _*ResourceTracker*_ is a tool used for cloud-based scheduled fulfil of tasks.
     * [Config](Syntax#config)
         * [Scheduler](Syntax#scheduler)
     * [CLI](Syntax#cli)
+
+## General
+
+_*ResourceTracker*_ is a tool used for 
