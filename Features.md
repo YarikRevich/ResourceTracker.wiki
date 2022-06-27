@@ -1,9 +1,3 @@
-## Available providers
-
-* Google Cloud Platform(GCP)
-* Amazon Web Services(AWS)
-* Azure(AZ)
-
 ## Modes
 
 _*ResourceTracker*_ can work both like **daemon** and **direct** application
