@@ -22,7 +22,15 @@ Here is a table with all statements.
 
 ## CLI
 
-There are such commands, which can be used from command line:
+There are such commands, which can be used from CLI:
+
+| Command      | Description | Parameters |
+| ----------- | ----------- | ----------- |
+| 20s     | Each 20 seconds       |f |
+| 20m      | Each 20 minutes       | f|
+| 20h      | Each 20 hours       |f |
+| 20d      | Each 20 days       |f | 
+| 20w      | Each 20 weeks       | f|
 
 * **help**: shows all available commands;
 * **start** _*project_name*_: starts tracking in a chosen **mode**;
