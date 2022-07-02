@@ -19,6 +19,7 @@ Here is a table with all statements.
 | 20h      | Each 20 hours       |
 | 20d      | Each 20 days       |
 | 20w      | Each 20 weeks       |
+| once      | One time      |
 
 ## CLI
 
@@ -26,17 +27,11 @@ There are such commands, which can be used from CLI:
 
 | Command      | Description | Parameters |
 | ----------- | ----------- | ----------- |
-| 20s     | Each 20 seconds       |f |
-| 20m      | Each 20 minutes       | f|
-| 20h      | Each 20 hours       |f |
-| 20d      | Each 20 days       |f | 
-| 20w      | Each 20 weeks       | f|
-
-* **help**: shows all available commands;
-* **start** _*project_name*_: starts tracking in a chosen **mode**;
-* **stop** _*project_name*_: stops tracking for a certain project if such one is run;
-* **status** _*project_name*_: shows status of a certain project;
-* **describe** _*project_name*_ _*request_name(optional)*_: describes settings from configurational file attached to certain project and request;
-* **logs** _*limit(optional;default:5)*_: shows the last logs no longer than stated length
-* **validate**: validates configurational file
+| **help**     | Shows all available commands       |None |
+| **start**      | Starts tracking       | project_name(String, _*optional*_)|
+| **stop**      | Stops tracking for a certain project or all ones       |project_name(String, _*optional*_) |
+| **status**      | Shows status of a certain project or all ones     |project_name(String, _*optional*_) | 
+| **describe**      | Describes certain project or request| project_name(String, _*optional*_), request_tag(String, _*optional*_)|
+| **logs**      | Shows logs       | limit(Integer, _*optional_*, default: 5)|
+| **validate**      | Validates configurational file |None|
 
