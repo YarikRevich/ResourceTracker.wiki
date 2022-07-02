@@ -10,6 +10,10 @@ In order to understand how to use of these modes go to [syntax](Syntax#modes)
 
 ## Report 
 
-_*ResourceTracker*_ records all resonses and then can generate reports. 
+_*ResourceTracker*_ records all responses on requests set in configuration file and then can generate reports. 
 
 Those reports can be sent to a certain email set in configurational file.
+
+**Atention!** Be aware, that all the reports will be sent from 'noreply.resourcetracker.report@gmail.com' email account
+
+That's why, it can end up in 'Spam' folder.
