@@ -1,10 +1,8 @@
 ## Configurational file
 
-_*ResourceTracker*_ uses YAML configurational language to set a configuration.
+_*ResourceTracker*_ uses **YAML** configurational language to set a configuration.
 
-These is an example of configurational file for all available cloud providers:
-
-![Configurational file](https://github.com/YarikRevich/ResourceTracker/blob/master/docs/images/configurationalfile.png)
+You can see an example of **YAML** configurational language using [this](https://github.com/YarikRevich/ResourceTracker/blob/master/default/resourcetracker.yaml) link
 
 ### Scheduler
 
